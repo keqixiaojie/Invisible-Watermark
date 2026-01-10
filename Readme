@@ -1,0 +1,15 @@
+### 代码待进一步整理
+
+# 运行
+python ParallelWatermark.py
+
+## 图片路径
+'ori_path'     -原二维码
+'wm_path'      -水印
+'out_embed'    -加水印后的二维码
+'sim_reality'  -屏摄的加水印二维码图片
+'out_extract'  -提取出来的水印（非屏摄提取）
+'out_real_extract'  -提取出来的水印（屏摄提取）
+
+## 几何校正
+python pic_stanard.py
